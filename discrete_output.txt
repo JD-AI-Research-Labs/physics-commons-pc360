@@ -1,0 +1,6 @@
+1/h= 24: grid optimum 0.0066684615, continuous global bracket [0.0062510,0.0067678]
+1/h= 72: grid optimum 0.0066650826, continuous global bracket [0.0065230,0.0067130]
+1/h=216: grid optimum 0.0066647807, continuous global bracket [0.0066171,0.0066799]
+feasible gap shifts at integer times 0 through 12:
+0.00000, -0.38426, -0.37963, -0.37037, -0.12037, 0.65741, 0.66204, 0.66204, 0.66667, 0.66667, 0.67593, 0.68056, 0.00000
+All pulse bounds, KMS population steps and endpoint constraints checked.

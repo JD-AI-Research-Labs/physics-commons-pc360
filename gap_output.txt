@@ -1,0 +1,17 @@
+q0=0.01; p0=0.0199000; dimensionless final time=4.0
+First upper-gap contacts A=1 and B=1.986098290; both ramp down at t=3
+Bath A
+    A protocol: final excited population 0.0070078887
+    B protocol: final excited population 0.0070912377
+  off protocol: final excited population 0.0101813248
+   64 time steps: independent lower/upper 0.006697162, 0.007116022
+  128 time steps: independent lower/upper 0.006848908, 0.007062029
+  256 time steps: independent lower/upper 0.006927489, 0.007034976
+Bath B
+    A protocol: final excited population 0.0079526530
+    B protocol: final excited population 0.0079218265
+  off protocol: final excited population 0.0101813248
+   64 time steps: independent lower/upper 0.006833018, 0.008244570
+  128 time steps: independent lower/upper 0.007366260, 0.008082187
+  256 time steps: independent lower/upper 0.007641423, 0.008001758
+Ambient Gibbs example: slew-to-interior switch at t=0.18206495, fastest upper-gap arrival t=0.34657359

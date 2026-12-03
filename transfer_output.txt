@@ -1,0 +1,13 @@
+T 1  s 6.283185307  g 6.283185307  beta 0.14  omega 15  thermal p 0.109096821
+global first-order coefficient 0.114170563011
+bare fixed dissipator 0.044460808730  zero-marker exchange 0.058356365475
+tangent ODE marker=1 phase=0.00  coefficient 0.114170563011  residual 1.39e-16
+tangent ODE marker=1 phase=0.83  coefficient 0.114170563011  residual 1.67e-16
+tangent ODE marker=0 phase=0.00  coefficient 0.058356365475  residual 1.39e-16
+epsilon 1e-02  error 1.137856832427e-03  error/epsilon 0.113785683  min final eigenvalue 2.917e-05  remainder 3.85e-06 <= 1.01e-04
+epsilon 1e-03  error 1.141319886297e-04  error/epsilon 0.114131989  min final eigenvalue 2.924e-06  remainder 3.86e-08 <= 1.00e-06
+epsilon 1e-04  error 1.141667076129e-05  error/epsilon 0.114166708  min final eigenvalue 2.924e-07  remainder 3.86e-10 <= 1.00e-08
+traceless interaction, qutrits  coefficient 0.124869116592  9x9 tangent residual 1.42e-15
+conservative coefficient enclosure [0.107055206, 0.121285356]
+global enclosure at epsilon 1e-12: [9.047025219369e-14, 1.212853555629e-13]
+All checks passed.

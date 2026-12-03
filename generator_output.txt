@@ -1,0 +1,8 @@
+Gamma(+1)=0.5-5.38870409e-19j, Gamma(-1)=0.125-0.288896755j, orthogonal population slope -0.055555556
+memory time M1/M0=0.66428247, horizon T=0.01
+four collision/crossing checks obey the M1 bound
+eps=0.1, initial min eigenvalue 5e-06, 1-F=-5.1785891e-05, analytic upper bound -2.3531532e-05
+  conservative microscopic fidelity error allowance 0.00099620896
+eps=0.03, initial min eigenvalue 1.5e-06, 1-F=-1.5543135e-05, analytic upper bound -7.4847581e-06
+eps=0.003, initial min eigenvalue 1.5e-07, 1-F=-1.5545978e-06, analytic upper bound -7.6484856e-07
+pure-input microscopic order-eps leakage, time kernel 5.32485159e-06, frequency overlap 5.32485157e-06
