@@ -2,6 +2,8 @@
 
 Two baths with the same temperature and the same bare transition rates require different optimal preparations, even with identical initial state, interaction algebra, maximum coupling, slew rate, and final time. In the first bath the coupling ramps up as fast as allowed. In the second it initially follows a strictly interior curve whose speed decreases during cooling. Both protocols finish with the auxiliary decoupled.
 
+Huang and Dong derive the same scalar population equation and optimize the instantaneous cooling current over an allowed frequency interval. Their equations (1)–(3) give the reference pointwise criterion. Here the control starts and ends at the bare gap. A hard derivative bound limits the gap reachable from the initial endpoint and the gap from which the final endpoint can still be reached. Their intersection gives our envelope in (2). For the falling spectrum the interior maximizer also has to be dynamically reachable, and its intersection with the envelope sets the return arc. [Huang and Dong, equations (1)–(3)](https://arxiv.org/html/2604.21230v1)
+
 ## Hamiltonian, bath and fidelity
 
 Use \(\hbar=1\) and inverse temperature \(\beta>0\). Let \(N=M=2\), \(Z|0\rangle=|0\rangle\), \(H_S=-x_0 Z_S/2\), \(H_A\) diagonal in \(Z_A\), and prepare \(A\) in \(|0\rangle\). The available interaction algebra is the real span of \(Z_S Z_A\):

@@ -6,6 +6,8 @@ Two resonant qubits give a cooling problem in which the joint spectrum changes d
 \]
 in the instantaneous **nonsecular Redfield** model. Here \(F\) is the ground-state population and \(\epsilon\) multiplies the bath generator. The coefficient is an explicit integral. We give an error enclosure at finite \(\epsilon\), an asymptotically optimal control, and a conventional zero-endpoint variant for devices that control only the exchange sector. The deadline, initialization and endpoint calibrations form part of this example. [Jacobs, problem 7](https://arxiv.org/abs/1304.0819) · [Lloyd and Montangero](https://arxiv.org/abs/1401.5047)
 
+Basilewitsch et al. established time-optimal resonant purity exchange with a two-level ancilla under their control assumptions. We use exchange to transfer entropy to a pure auxiliary. The contribution quantified here is the weak-noise leading error of that preparation in the specified dressed nonsecular generator, optimized over the endpoint-calibrated, amplitude- and slew-bounded control class below. The dissipative scalar examples in the companion analysis operate with a fixed auxiliary. [Basilewitsch et al., Fundamental Bounds on Qubit Reset](https://arxiv.org/abs/2001.09107)
+
 ## Controls and exact noiseless solution
 
 Use frequency units \(\hbar=1\). Take \(H_0=\omega(n_S+n_A)\), \(A\) initially in \(|0\rangle\), and \(\rho_S=(1-p)|0\rangle\langle0|+p|1\rangle\langle1|\), \(0<p<1\). Write \(P_e\) for the projector on \(|00\rangle,|11\rangle\). Impose

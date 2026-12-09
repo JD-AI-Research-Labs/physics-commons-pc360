@@ -2,6 +2,8 @@
 
 This example gives a fully reproducible nonmonotone spectrum for which one can bound the global optimum over **all** continuous-time pulses in the stated hardware class. The lower bound allows waveforms between all grid points. The upper bound comes from a specific feasible continuous pulse whose complete node list the program can print.
 
+The scalar current criterion of Huang and Dong is a useful comparison when the frequency can be chosen pointwise. Here the feasible state for the optimization includes the current gap. The hard bound on its time derivative restricts each admissible graph edge to a change of zero or one spatial step per time step. Fixing both endpoint nodes at zero enforces the return to the bare gap. The interval sweep below includes the off-grid values that such continuous pulses can visit between adjacent nodes. [Huang and Dong, equations (1)–(3)](https://arxiv.org/html/2604.21230v1)
+
 ## Physical input
 
 Work in units $\hbar=\beta=1$ with $Z|0\rangle=|0\rangle$. A pure auxiliary in $|0\rangle$ and the interaction $-(u/2)Z_S Z_A$ give the target qubit an instantaneous energy gap $w=5+u$. The bath couples to $X_S$. Fix $|u|\le1$, $|\dot u|\le1$, $u(0)=u(12)=0$, so the interaction bounds are $g=s=1/2$ in these units. The initial excitation is $p(0)=7/200$. On this invariant diagonal initial sector the full instantaneous Bloch–Redfield population equation agrees with the thermal population equation. The target infidelity is $p$, and
